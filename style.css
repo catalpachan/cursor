@@ -1,0 +1,166 @@
+:root {
+  --bg: #06111f;
+  --panel: #0f2138;
+  --text: #e9f0ff;
+  --muted: #b8c6e3;
+  --primary: #38b6ff;
+  --primary-dark: #0a84d0;
+  --card: #102845;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  font-family: "PingFang SC", "Microsoft YaHei", sans-serif;
+  color: var(--text);
+  background: var(--bg);
+  line-height: 1.7;
+}
+
+.container {
+  width: min(1080px, 92%);
+  margin: 0 auto;
+}
+
+.site-header {
+  position: sticky;
+  top: 0;
+  z-index: 10;
+  background: rgba(6, 17, 31, 0.88);
+  backdrop-filter: blur(8px);
+  border-bottom: 1px solid rgba(56, 182, 255, 0.18);
+}
+
+.nav-wrap {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0.9rem 0;
+}
+
+.logo {
+  color: var(--text);
+  text-decoration: none;
+  font-size: 1.15rem;
+  font-weight: 700;
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 1.2rem;
+  margin: 0;
+  padding: 0;
+}
+
+.nav-links a {
+  color: var(--muted);
+  text-decoration: none;
+  font-size: 0.95rem;
+}
+
+.nav-links a:hover {
+  color: var(--primary);
+}
+
+.hero {
+  min-height: 72vh;
+  display: grid;
+  place-items: center;
+  background: radial-gradient(circle at 80% 20%, #173d66 0%, var(--bg) 45%),
+    linear-gradient(135deg, #0a1627 0%, #06111f 100%);
+}
+
+.hero-content {
+  padding: 4.5rem 0 4rem;
+}
+
+.tag {
+  color: var(--primary);
+  letter-spacing: 0.14em;
+  margin-bottom: 0.8rem;
+  font-size: 0.85rem;
+}
+
+h1,
+h2,
+h3 {
+  margin-top: 0;
+}
+
+h1 {
+  font-size: clamp(2rem, 4.2vw, 3.2rem);
+  margin-bottom: 1rem;
+}
+
+.hero-desc {
+  max-width: 720px;
+  color: var(--muted);
+  margin-bottom: 1.6rem;
+}
+
+.cta {
+  display: inline-block;
+  background: linear-gradient(90deg, var(--primary), var(--primary-dark));
+  color: white;
+  text-decoration: none;
+  padding: 0.75rem 1.4rem;
+  border-radius: 999px;
+  font-weight: 600;
+}
+
+.section {
+  padding: 4rem 0;
+}
+
+.section p {
+  color: var(--muted);
+}
+
+.alt-bg {
+  background: #09192d;
+}
+
+.grid {
+  display: grid;
+  gap: 1rem;
+}
+
+.cards {
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+}
+
+.card,
+.feature,
+.contact-card {
+  background: var(--card);
+  border: 1px solid rgba(56, 182, 255, 0.16);
+  border-radius: 14px;
+  padding: 1.1rem;
+}
+
+.feature-list {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.site-footer {
+  border-top: 1px solid rgba(56, 182, 255, 0.15);
+  text-align: center;
+  padding: 1.2rem 0;
+  color: #8da2c9;
+}
+
+@media (max-width: 760px) {
+  .nav-wrap {
+    flex-direction: column;
+    gap: 0.7rem;
+  }
+
+  .nav-links {
+    flex-wrap: wrap;
+    justify-content: center;
+  }
+}
